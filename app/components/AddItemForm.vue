@@ -23,7 +23,7 @@
       </div>
 
       <div
-        class="grid gap-3 lg:grid-cols-[minmax(0,1.3fr)_minmax(13rem,0.75fr)_auto]"
+        class="grid gap-3 lg:grid-cols-[minmax(0,1.3fr)_minmax(13rem,0.75fr)_auto] lg:items-end"
       >
         <label class="sr-only" for="item-name">Item name</label>
         <input

@@ -66,6 +66,17 @@
       </section>
 
       <section class="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+        <div class="md:col-span-2 xl:col-span-3 flex items-center justify-between gap-3 px-1">
+          <div>
+            <p class="planner-kicker">Loads by category</p>
+            <h3 class="planner-heading mt-2 text-2xl text-stone-900">
+              Five groups, one clear pass.
+            </h3>
+          </div>
+          <p class="hidden text-sm text-stone-500 md:block">
+            Each card turns ready at three items.
+          </p>
+        </div>
         <CategoryCard
           v-for="group in groupedCategories"
           :key="group.category.id"

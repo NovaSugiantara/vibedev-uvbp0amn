@@ -19,15 +19,15 @@ State in-memory + localStorage only. Do not add features not listed below.
 
 ## Required features (do not skip, do not add extra)
 
-- [ ] Add item: name input + category select (whites, lights, darks, delicates, heavy-duty)
-- [ ] Items grouped by category in cards
-- [ ] Each card shows item count
-- [ ] Each card shows a ready indicator when count >= 3
-- [ ] Remove individual item from any group
-- [ ] "Clear Done" button clears ALL ready groups at once
-- [ ] Header shows: total items across all categories, total loads ready
-- [ ] State persists via localStorage
-- [ ] Fully responsive, single page, no auth/backend
+- [x] Add item: name input + category select (whites, lights, darks, delicates, heavy-duty)
+- [x] Items grouped by category in cards
+- [x] Each card shows item count
+- [x] Each card shows a ready indicator when count >= 3
+- [x] Remove individual item from any group
+- [x] "Clear Done" button clears ALL ready groups at once
+- [x] Header shows: total items across all categories, total loads ready
+- [x] State persists via localStorage
+- [x] Fully responsive, single page, no auth/backend
 
 ## Scoring rubric (this is what gets judged — read before every commit)
 

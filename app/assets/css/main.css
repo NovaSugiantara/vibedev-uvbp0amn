@@ -1,6 +1,22 @@
 @import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
 @import "tailwindcss";
 
+@theme {
+  --font-sans: "Work Sans", system-ui, sans-serif;
+  --animate-pulse-dot: pulse-dot 2s ease-in-out infinite;
+  --animate-slide-up: slide-up 0.3s ease-out;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.25); }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(0.5rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 :root {
   --page-bg: #f5f0e8;
   --page-bg-strong: #ede3d4;
@@ -217,6 +233,7 @@
   }
 
   .category-card--ready {
+    transform: translateY(-2px);
     box-shadow:
       0 26px 56px rgba(67, 49, 34, 0.1),
       0 0 0 1px rgba(255, 255, 255, 0.55) inset;

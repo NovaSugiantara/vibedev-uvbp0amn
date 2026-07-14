@@ -8,7 +8,10 @@
   >
     <header class="flex items-start justify-between gap-3 mb-4">
       <div class="flex items-center gap-3 min-w-0">
-        <span class="category-dot shrink-0" aria-hidden="true" />
+        <span
+          :class="['category-dot shrink-0', ready && 'animate-pulse-dot']"
+          aria-hidden="true"
+        />
         <div class="min-w-0">
           <h2 class="font-semibold text-base text-stone-900 truncate">
             {{ category.label }}
@@ -65,9 +68,12 @@
       <li
         v-if="items.length === 0"
         key="empty"
-        class="rounded-xl border border-dashed border-stone-200 bg-white/40 px-3 py-3 text-sm text-stone-500"
+        class="rounded-2xl border border-dashed border-stone-200 bg-white/45 px-4 py-4 text-sm text-stone-500"
       >
-        No items yet
+        <p class="font-medium text-stone-700">Nothing here yet</p>
+        <p class="mt-1 text-xs leading-5 text-stone-500">
+          Add a piece to start building this load.
+        </p>
       </li>
     </TransitionGroup>
 
